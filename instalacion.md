@@ -1,4 +1,5 @@
-#Como instalar:
+# Como instalar:
+
 1  - copiar todos los archivos a una USB __(formato FAT32)__
 
 2  - lanzar uLaunchELF __(Ver nota 1)__ desde la consola.
