@@ -5,7 +5,7 @@
   - [manual](https://github.com/israpps/Funtuna-Fork/wiki/manual-installation)
   - [Mca2.0 image](https://github.com/israpps/Funtuna-Fork/wiki/memory-card-anihilator-image-installation)
 
-+ [Changelog]
++ [[Changelog]](https://github.com/israpps/Funtuna-Fork/wiki/changelog)
 
 
 
