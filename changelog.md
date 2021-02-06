@@ -56,7 +56,16 @@ Now everyone can make pull requests to change/update/reorganize the contents of 
        - Re-added missing feature related to USB-Drivers
 
 
+# [1.0.7]
 
++ CFG.EFL
+  - minor changes to code
+
+  - eliminated integrated icon files to reduce size (those where unused files)
++ BOOT.ELF
+  - replaced "loading" logo with a black rectangle to reduce size (that logo was unused, all the code related to that logo will be eliminated soon
+
+)
 # [1.0.9]
 
 + added first memory card anihilator backup image to make installation easier for noobs
@@ -64,5 +73,5 @@ Now everyone can make pull requests to change/update/reorganize the contents of 
 + replaced PSU_ule.elf
 
     **before:** _uLaunchELF 4.37_ 
-
++
     **now:** _wLaunchELF 4.43a_ISR rev1_
