@@ -1,4 +1,6 @@
-**ENGLISH**
+## **ENGLISH**
+
+***
 
 + [Installation]
   - manual
@@ -6,3 +8,15 @@
 
 + [Changelog]
 
+
+
+## **ESPAÑOL**
+
+
+***
+
++ [Instalación]
+  - manual
+  - imagen Mca2.0
+
++ [Cambios]
