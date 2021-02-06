@@ -19,3 +19,13 @@
 9. go back to mc0, press R1, select **PSUPaste**. you should see a folder called _"BXEXEC-FUNTUNA"_ now . **(see note 3)**
 
 10. if you have a folder called **_FORTUNA_** delete it 
+
+***
+#### NOTES
+
+1. you should use the uLaunchELF version bundled in this package during installation (ULE_psu.ELF)
+
+2. check if you can see a green scuare at the right upper corner
+
+3. NEVER TOUCH THIS FOLDER
+
