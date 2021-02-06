@@ -1,6 +1,5 @@
 ## **ENGLISH**
 
-***
 
 + [Installation]
   - manual
@@ -13,7 +12,6 @@
 ## **ESPAÑOL**
 
 
-***
 
 + [Instalación]
   - manual
