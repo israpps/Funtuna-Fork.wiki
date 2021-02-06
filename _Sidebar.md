@@ -14,7 +14,7 @@
 
 
 + [Instalación]
-  - manual
+  - [manual](https://github.com/israpps/Funtuna-Fork/wiki/Instalaci%C3%B3n)
   - imagen Mca2.0
 
 + [Cambios]
