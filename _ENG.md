@@ -1,0 +1,5 @@
+english sidebar
+
+  - [[installation]]
+
+  - [[changelog]]
