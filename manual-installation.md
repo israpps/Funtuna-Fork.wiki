@@ -1,0 +1,21 @@
+# How to Install:
+
+1. copy/unzip all files to a usb device (format=FAT32).
+
+2. launch uLaunchELF **(See note1)**.
+
+3. on uLaunchELF Go to "File Browser", then to _"mass:/"_, locate the files that you copied and choose a package **(every folder that begins with '!' is a package) (funtuna-basic is recomended for newbies, funtuna-clean has only the files needed by funtuna and uLaunchELF 41e4ebe)**
+
+4. enter the package folder, select the _BOOT_ folder and press **R1**, select **"copy"** **(see note 2)**
+
+5. get out of mass pressing triangle and enter into _mc0:/_
+
+6. press **R1** and select **"paste"**
+
+7. go back to the files you copied into the USB *(mass:/)*
+
+8. select the file _"FUNTUNA-LAUNCHER.PSU"_, press **R1** and select **"copy"** **(see note 2)**
+
+9. go back to mc0, press R1, select **PSUPaste**. you should see a folder called _"BXEXEC-FUNTUNA"_ now . **(see note 3)**
+
+10. if you have a folder called **_FORTUNA_** delete it 
