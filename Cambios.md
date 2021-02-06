@@ -55,3 +55,28 @@ Reemplazado uLaunchELF 4.43a 41e4ebe con 4.43a_ISR rev1
 + CFG.ELF:
 Re-añadida funcion faltante relacionsda a los drivers USB
 
+
+***
+
+
+# [1.0.7]
+
++ CFG.EFL
+  - cambios menores al codigo
+
+  - eliminados iconos integradospara reducir tamaño del archivo (esos archivos no están en uso)
++ BOOT.ELF
+  - reemplazado logo "cargando" que estaba en desuso para reducir tamaño del archivo.
+
+
+***
+
+
+# [1.0.9]
+añadida primer imagen de tarjeta de memoria de memory card anihilator, (proximamente se proveerá un tutorial para instalar FunTuna-fork con dicha imagen)
+
+ + reemplazado PSU_ule.elf
+
+   antes: uLaunchELF 4.37
+
+   ahora: wLaunchELF 4.43a_ISR rev1
