@@ -15,6 +15,6 @@
 
 + [Instalación]
   - [manual](https://github.com/israpps/Funtuna-Fork/wiki/Instalaci%C3%B3n)
-  - imagen Mca2.0
+  - [imagen Mca2.0](https://github.com/israpps/Funtuna-Fork/wiki/instalacion-con-imagen-memory-card-anihilator-2.0)
 
 + [Cambios]
