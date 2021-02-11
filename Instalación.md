@@ -2,7 +2,7 @@
 
 2  - lanzar uLaunchELF __(Ver nota 1)__ desde la consola.
 
-3  - en uLaunchELF dirijase a _"File Browser"_, luego a _"mass:/"_, dirijase a donde colocó los archivos incluidos junto a este y elija uno de los paquetes __(las carpetas que empiezan con '!')__ __(funtuna basic se recomienda para principiantes, funtuna-clean tiene los archivos Basicos)__
+3  - en uLaunchELF dirijase a _"File Browser"_, luego a _"mass:/"_, dirijase a donde colocó los archivos incluidos junto a este y elija uno de los paquetes __(las carpetas que empiezan con '!')__ __(funtuna basic se recomienda para principiantes, funtuna-clean tiene los archivos Basicos + uLaunchELF 4.43a_ISR)__
 
 4  - una vez elegido el paquete entre a la carpeta del mismo, sitúese sobre la carpeta _"BOOT"_ y presione R1, luego en copy __(ver nota 2)__
 
