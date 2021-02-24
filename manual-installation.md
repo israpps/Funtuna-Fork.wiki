@@ -4,9 +4,9 @@
 
 2. launch uLaunchELF **(See note1)**.
 
-3. on uLaunchELF Go to "File Browser", then to _"mass:/"_, locate the files that you copied and choose a package **(every folder that begins with '!' is a package) (funtuna-basic is recomended for newbies, funtuna-clean has only the files needed by funtuna and uLaunchELF 41e4ebe)**
+3. on uLaunchELF Go to "File Browser", then to _"mass:/"_, locate the files that you copied and choose a package **(every folder that begins with '!' is a package) (funtuna-basic is recomended for newbies, funtuna-clean has only the files needed by funtuna and uLaunchELF 4.43a_ISR)**
 
-4. enter the package folder, select the _BOOT_ folder and press **R1**, select **"copy"** **(see note 2)**
+4. enter the package folder, press the **square** button, then press **R1**, select **"copy"** **(see note 2)**
 
 5. get out of mass pressing triangle and enter into _mc0:/_
 
@@ -27,5 +27,5 @@
 
 2. check if you can see a green scuare at the right upper corner
 
-3. NEVER TOUCH THIS FOLDER
+3. __NEVER TOUCH THIS FOLDER__
 
