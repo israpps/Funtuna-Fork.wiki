@@ -19,7 +19,7 @@
 
 ## **ESPAÑOL**
 
-+ [__[Preguntas comunes]__](https://github.com/israpps/Funtuna-Fork/wiki/Preguntas-comunes)
++ [__[Preguntas Frecuentes]__](https://github.com/israpps/Funtuna-Fork/wiki/Preguntas-Frecuentes)
 
 + **[Instalación]**
   - [_**manual**_](https://github.com/israpps/Funtuna-Fork/wiki/Instalaci%C3%B3n)
