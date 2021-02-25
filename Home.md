@@ -1,1 +1,1 @@
-Welcome to the Funtuna-Fork wiki!
+![LOGO](https://github.com/israpps/Funtuna-Fork/blob/main/logos%20%26%20others/WIKI.PNG)
