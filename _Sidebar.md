@@ -1,3 +1,6 @@
+#INDEX
+
+
 ## **ENGLISH**
 
 + [__[common questions]__](https://github.com/israpps/Funtuna-Fork/wiki/Common-questions)
