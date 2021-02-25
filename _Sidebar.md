@@ -9,6 +9,8 @@
 + [**[Changelog]**](https://github.com/israpps/Funtuna-Fork/wiki/changelog)
 
 
++ [**[Report issyes]**](https://github.com/israpps/Funtuna-Fork/wiki/issue-rules)
+
 
 
 ## **ESPAÑOL**
@@ -21,3 +23,5 @@
 
 
 + [**[Cambios]**](https://github.com/israpps/Funtuna-Fork/wiki/Cambios)
+
++ [**[Reportar bugs]**](https://github.com/israpps/Funtuna-Fork/wiki/repotar-issues)
