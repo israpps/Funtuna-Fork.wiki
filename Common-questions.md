@@ -1,4 +1,3 @@
-## Common questions 
 
 
 | CFG.ELF Freezes when I try to Configure a new app from `mass:/` |
