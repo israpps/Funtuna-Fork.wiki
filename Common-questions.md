@@ -4,7 +4,7 @@
 | CFG.ELF Freezes when I try to Configure a new app from `mass:/` |
 ------------ |
 
-   there are two possible answers for this question based on another question: `did you download Funtuna Fork Before 28/1/2021?`
+   there are two possible answers for this question based on another question: `did you download Funtuna Fork After 28/1/2021?`
    - if `yes`: __start a [new issue](https://github.com/israpps/Funtuna-Fork/issues)__
    - if `no`: update funtuna from [here](https://github.com/israpps/Funtuna-Fork/releases), this was solved on the commit [71b2dd8](https://github.com/israpps/Funtuna-Fork/commit/b9e3d8f4ff48df03c371a23702f78e8c52444e97)
 
