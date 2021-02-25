@@ -9,7 +9,7 @@
 + [**[Changelog]**](https://github.com/israpps/Funtuna-Fork/wiki/changelog)
 
 
-+ [**[Report issyes]**](https://github.com/israpps/Funtuna-Fork/wiki/issue-rules)
++ [**[Report issues]**](https://github.com/israpps/Funtuna-Fork/wiki/issue-rules)
 
 
 
