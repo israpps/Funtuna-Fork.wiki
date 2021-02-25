@@ -1,6 +1,6 @@
 ## **ENGLISH**
 
-
++ [__[common questions]__](https://github.com/israpps/Funtuna-Fork/wiki/Common-questions)
 + **[Installation]**
   - [**_manual_**](https://github.com/israpps/Funtuna-Fork/wiki/manual-installation)
   - [**_Mca2.0 image_**](https://github.com/israpps/Funtuna-Fork/wiki/memory-card-anihilator-image-installation)
@@ -15,7 +15,7 @@
 
 ## **ESPAÑOL**
 
-
++ [__[Preguntas comunes]__](https://github.com/israpps/Funtuna-Fork/wiki/Preguntas-comunes)
 
 + **[Instalación]**
   - [_**manual**_](https://github.com/israpps/Funtuna-Fork/wiki/Instalaci%C3%B3n)
