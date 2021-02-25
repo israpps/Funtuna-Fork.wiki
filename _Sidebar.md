@@ -15,7 +15,6 @@
 + [**[Report issues]**](https://github.com/israpps/Funtuna-Fork/wiki/issue-rules)
 
 
-***
 
 
 ## **ESPAÑOL**
