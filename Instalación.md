@@ -30,7 +30,7 @@
 ***
 
 
-**Nota 1 = Se recomienda utilizar el ulaunchelf incluido en este paquete (ULE_psu.ELF)**
+**Nota 1 = Se recomienda utilizar el ulaunchelf incluido en este paquete (ULE_psu.ELF), se recomienda utilizarlo para evitar errores al realizar el paso 9**
 
 **nota 2 = si lo hizo bien debería aparecer un cuadrado verde en la esquina superior derecha de la pantalla**
 
