@@ -23,7 +23,7 @@
 ***
 #### NOTES
 
-1. you should use the uLaunchELF version bundled in this package during installation (ULE_psu.ELF)
+1. you should use the uLaunchELF version bundled in this package during installation (ULE_psu.ELF) to ensure the step 9 is performed correctly
 
 2. check if you can see a green scuare at the right upper corner
 
