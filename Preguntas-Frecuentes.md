@@ -24,7 +24,7 @@ borra el archivo de configuracion y ejecuta el nuevo OPL para recrear el archivo
 algo (probablemente **vos**, si es que tocaste algo en la carpeta `BXEXEC-FUNTUNA`) afectó la fecha de la carpeta de fortuna
 
 esta es la solución:
- 1. ejecuta uLaunchELF [4.43x_ISR](https://github.com/israpps/Funtuna-Fork/blob/main/__Release/ULE_psu.ELF) (incluido en el paquete de funtuna como `ULE_psu.ELF`)
+ 1. ejecuta [uLaunchELF 4.43x_ISR](https://github.com/israpps/Funtuna-Fork/blob/main/__Release/ULE_psu.ELF) (incluido en el paquete de funtuna como `ULE_psu.ELF`)
  2. entre a filebrowser
  3. entre en la memory card (`mc0:/` para slot 1 y `mc1:/` para slot 2)
  4. seleccione la carpeta `BXEXEC-FUNTUNA`, presione R1 y elija la opción `Fortuna Date`.
